@@ -45,7 +45,9 @@ Aplikasi ditujukan untuk petugas administrasi dalam melakukan simulasi perhitung
 ## Profil BuktiKarya
 Tautan profil: -
 
-# Hasil Pengujian
+## Video Demonstrasi
+Link:https://drive.google.com/file/d/1Le7CLlmi1KQLB4M_misFtQpl4_K6NFtM/view?usp=sharing
+## Hasil Pengujian
 
 Pengujian dilakukan lewat form di browser memakai 10 skenario dari soal. Hasil yang diharapkan sudah dihitung dari rumus, sedangkan hasil aktual dan status diisi sesuai hasil saat aplikasi dijalankan.
 
@@ -62,7 +64,7 @@ Pengujian dilakukan lewat form di browser memakai 10 skenario dari soal. Hasil y
 | 9 | Nama berisi `<script>alert(1)</script>` | Teks tampil apa adanya di slip dan tidak dieksekusi sebagai skrip (tidak ada pop-up) | Hasil pengujian sesuai dengan hasil yang diharapkan | Berhasil |
 | 10 | Jabatan tidak termasuk daftar (value pilihan diubah lewat Inspect Element, misalnya jadi "Direktur") | Ditolak; muncul pesan: "Jabatan wajib dipilih dari daftar yang tersedia." dan gaji pokok tidak dipakai | Hasil pengujian sesuai dengan hasil yang diharapkan | Berhasil |
 
-# Screenshot BuktiKarya
+## Screenshot BuktiKarya
 <img width="940" height="866" alt="image" src="https://github.com/user-attachments/assets/aa3bce59-4f9f-4e17-8fd7-7cfa8a6c6eb2" />
 <img width="940" height="841" alt="image" src="https://github.com/user-attachments/assets/eee30eed-d548-4fa3-b3ab-db0c62c545a1" />
 <img width="940" height="535" alt="image" src="https://github.com/user-attachments/assets/ae211bdf-a416-4148-b358-c3c272db4425" />
