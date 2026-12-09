@@ -1,7 +1,7 @@
 # Sistem Simulasi Penggajian Karyawan
 
 ## Tentang Karya
-Aplikasi berbasis web menggunakan PHP untuk melakukan simulasi perhitungan gaji karyawan. Aplikasi ini dibuat sebagai tugas ATS Web Programming.
+Aplikasi berbasis web menggunakan PHP untuk melakukan simulasi perhitungan gaji karyawan.
 
 ## Tujuan dan Pengguna
 Aplikasi ditujukan untuk petugas administrasi dalam melakukan simulasi perhitungan gaji karyawan berdasarkan jabatan, kehadiran, jam lembur, dan nilai kinerja.
